@@ -1,0 +1,14 @@
+[
+  {
+    "id": "55b3a77b-e24d-49f8-8956-9a67582ed360",
+    "userId": "user-id-1",
+    "movieId": "639933",
+    "viewedAt": "2026-06-30T17:00:45.826Z"
+  },
+  {
+    "id": "cef0f24a-f2c5-4444-98ea-9d9a5684ecfc",
+    "userId": "user-id-1",
+    "movieId": "756999",
+    "viewedAt": "2026-06-30T17:01:21.779Z"
+  }
+]

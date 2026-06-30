@@ -1,0 +1,28 @@
+[
+  {
+    "id": "admin-id-1",
+    "username": "admin",
+    "email": "admin@cinematch.com",
+    "passwordHash": "$2a$10$19c9UHbXLnSrDPyf6.p8KubPoOR52Wgo5S8DlQbBPMjjmDf/MDCK6",
+    "role": "admin",
+    "favoriteGenres": [
+      "Sci-Fi",
+      "Action",
+      "Drama"
+    ],
+    "createdAt": "2026-06-30T16:56:25.028Z"
+  },
+  {
+    "id": "user-id-1",
+    "username": "moviefan",
+    "email": "user@cinematch.com",
+    "passwordHash": "$2a$10$19c9UHbXLnSrDPyf6.p8Ku2FRUdR9AHI6UusmL/aEAwGObESj2u.e",
+    "role": "user",
+    "favoriteGenres": [
+      "Comedy",
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "createdAt": "2026-06-30T16:56:25.030Z"
+  }
+]

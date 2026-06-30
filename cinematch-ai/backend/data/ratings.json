@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1060b2c1-f7de-44bf-bd3a-c2af5231290a",
+    "userId": "user-id-1",
+    "movieId": "157336",
+    "rating": 5,
+    "createdAt": "2026-06-30T16:56:27.939Z"
+  },
+  {
+    "id": "eea52412-b6a6-4bb9-9446-709b9735e87b",
+    "userId": "user-id-1",
+    "movieId": "27205",
+    "rating": 5,
+    "createdAt": "2026-06-30T16:56:27.925Z"
+  },
+  {
+    "id": "4c7393ed-1ec0-4729-a4b0-418092f8a587",
+    "userId": "user-id-1",
+    "movieId": "862",
+    "rating": 4,
+    "createdAt": "2026-06-30T16:56:27.925Z"
+  },
+  {
+    "id": "f747452a-e466-4e58-a4b0-11b2cb1a4a56",
+    "userId": "user-id-1",
+    "movieId": "155",
+    "rating": 5,
+    "createdAt": "2026-06-30T16:56:27.925Z"
+  },
+  {
+    "id": "2135d477-9d01-4bcb-8787-226a272d30c9",
+    "userId": "user-id-1",
+    "movieId": "8363",
+    "rating": 2,
+    "createdAt": "2026-06-30T16:56:27.925Z"
+  }
+]

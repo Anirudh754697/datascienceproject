@@ -1,0 +1,78 @@
+[
+  {
+    "id": "58a932d2-8178-465d-8c7d-afd702394124",
+    "name": "Action"
+  },
+  {
+    "id": "c51be075-0bf2-4017-bfa5-e8d644491b67",
+    "name": "Adventure"
+  },
+  {
+    "id": "9c4eca3f-b95e-42e3-9d9b-4e7ee0ae6fa5",
+    "name": "Fantasy"
+  },
+  {
+    "id": "9c38972a-8f47-40b6-a319-d537a546b9ce",
+    "name": "Comedy"
+  },
+  {
+    "id": "00d0c82e-1f91-49a8-8ebc-546d1dcd84f3",
+    "name": "Science Fiction"
+  },
+  {
+    "id": "d7bbc6c0-a769-4101-8b17-9f924d050f2a",
+    "name": "Family"
+  },
+  {
+    "id": "fd2f2ca5-aa93-45dc-b84e-4728c4be4f8c",
+    "name": "Thriller"
+  },
+  {
+    "id": "ed5af376-6c94-4aa4-af44-dc0f6b6e6b02",
+    "name": "Crime"
+  },
+  {
+    "id": "2583c212-890e-45f9-8ba3-e5f2dd34dbbf",
+    "name": "Animation"
+  },
+  {
+    "id": "ce3dffa0-8fb3-415d-8950-21c3c94885ec",
+    "name": "Mystery"
+  },
+  {
+    "id": "39734ab0-2ed5-42a0-a406-2b27bea6f839",
+    "name": "Horror"
+  },
+  {
+    "id": "79ae2f7f-dd0b-4f7b-9cd9-08ac1876b075",
+    "name": "Drama"
+  },
+  {
+    "id": "e094e257-fc1b-43a9-80d7-3bf0dbe30441",
+    "name": "Music"
+  },
+  {
+    "id": "38bf0749-0db8-497e-a818-35970e3c3c3c",
+    "name": "Romance"
+  },
+  {
+    "id": "dae76a0e-fe2b-44bd-a9a2-9bf3e1d156d4",
+    "name": "War"
+  },
+  {
+    "id": "3f5d8c07-4791-469f-85f7-9a9a90acee90",
+    "name": "History"
+  },
+  {
+    "id": "a484dc5b-1651-47e1-85e2-50706ddcc40b",
+    "name": "Western"
+  },
+  {
+    "id": "3e306e24-0070-4cc8-aa40-f30d3098f755",
+    "name": "Documentary"
+  },
+  {
+    "id": "0ad8e649-612a-4501-b404-8914b3d1c4c8",
+    "name": "TV Movie"
+  }
+]
